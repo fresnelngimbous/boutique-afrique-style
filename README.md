@@ -1,71 +1,30 @@
 # Boutique Afrique Style
 
-Site vitrine d'une boutique de mode africaine, construit en équipe avec **HTML, CSS et JavaScript** dans le cadre du TP *Travailler en équipe avec Git et GitHub* (Labo Academy).
+Site web vitrine et catalogue e-commerce dédié à la mode et aux créations inspirées du style africain, réalisé dans le cadre d'un projet collaboratif avec Git et GitHub.
 
-🔗 **Site en ligne** : https://fresnelngimbous.github.io/boutique-afrique-style/
+## Fonctionnalités principales
 
-![Capture d'écran de la page d'accueil](docs/capture-accueil.png)
+* **Page d'accueil (`index.html`) :** Présentation de la marque, bannière d'accueil et accès rapide au catalogue.
+* **Catalogue produits (`catalogue.html`) :** Affichage des articles avec aperçu et gestion du panier.
+* **Page de contact (`contact.html`) :** Formulaire de contact avec validation JavaScript (`contact.js`).
+* **Identité visuelle (`css/`) :** Charte graphique unifiée (couleurs bleu marine et doré, typographie et mise en page responsive).
 
-## Fonctionnalités
+## Équipe et répartition des tâches
 
-- **Accueil** : bandeau de présentation et bouton vers le catalogue
-- **Catalogue** : grille de 6 produits (image, nom, prix) et bouton « Ajouter au panier » avec compteur
-- **Contact** : formulaire (nom, email, message) avec validation JavaScript
-- **Charte graphique** : palette indigo / ocre / hibiscus, menu et pied de page communs, site adapté au mobile
+| Membre | Compte GitHub | Branche de travail | Rôle et contributions |
+| :--- | :--- | :--- | :--- |
+| **Luc Fresnel Ngimbous** | `@fresnelngimbous` | `feature/page-accueil` | Architecture initiale du dépôt, page d'accueil (`index.html`), styles de l'accueil (`css/accueil.css`), revue et fusion des Pull Requests |
+| **zungang kuate manuel** | `@[Pseudo-GitHub-Membre-B]` | `feature/page-catalogue` | Développement de la page catalogue (`catalogue.html`), intégration des produits et gestion du panier |
+| **Kingsley Tia Jason** | `@kinggjs123` | `feature/page-contact` | Conception du formulaire de contact (`contact.html`), mise en forme et validation JavaScript (`contact.js`) |
+| **Ulrich Kuate** | `@Ultrix-3` | `style/design-global` & `docs/readme` | Charte graphique globale (`css/style.css`), harmonisation des titres et structure de la documentation |
 
 ## Structure du projet
 
-```
+```text
 boutique-afrique-style/
-├── index.html
-├── catalogue.html
-├── contact.html
-├── css/
-│   ├── style.css        # charte graphique globale
-│   ├── accueil.css
-│   ├── catalogue.css
-│   └── contact.css
-├── js/
-│   ├── catalogue.js
-│   └── contact.js
-└── README.md
-```
-
-## Lancer le site en local
-
-```bash
-git clone https://github.com/fresnelngimbous/boutique-afrique-style.git
-cd boutique-afrique-style
-```
-
-Puis ouvrir `index.html` dans un navigateur. Aucune installation n'est nécessaire.
-
-## Équipe
-
-| Membre | Rôle | Fichiers | GitHub |
-|---|---|---|---|
-| A | Mainteneur + page d'accueil | `index.html`, `css/accueil.css` | [@fresnelngimbous](https://github.com/fresnelngimbous) |
-| B | Page catalogue | `catalogue.html`, `css/catalogue.css`, `js/catalogue.js` | @`<pseudo>` |
-| C | Page contact | `contact.html`, `css/contact.css`, `js/contact.js` | @`<pseudo>` |
-| D | Design global + README | `css/style.css`, `README.md` | @`<pseudo>` |
-
-## Organisation du travail
-
-- **Workflow** : GitHub Flow. Personne ne travaille directement sur `main`, chaque tâche passe par une branche et une Pull Request relue par un coéquipier.
-- **Branches** : `feature/...`, `fix/...`, `style/...`, `docs/...`
-- **Commits** : convention *Conventional Commits* (`feat:`, `fix:`, `style:`, `docs:`)
-- **Suivi** : Issues et tableau de projet GitHub (À faire, En cours, Terminé)
-
-## Retour d'expérience
-
-### Qu'est-ce qui a bien fonctionné dans notre collaboration ?
-
-_À compléter par l'équipe._
-
-### Quel problème avons-nous rencontré ?
-
-_À compléter par l'équipe (conflit, oubli, mauvaise communication)._
-
-### Que ferions-nous différemment la prochaine fois ?
-
-_À compléter par l'équipe._
+├── index.html          # Page d'accueil
+├── catalogue.html      # Page catalogue et panier
+├── contact.html        # Page et formulaire de contact
+├── css/                # Feuilles de style (charte globale et pages)
+├── js/                 # Scripts JavaScript (validation du formulaire, panier)
+└── README.md           # Documentation du projet

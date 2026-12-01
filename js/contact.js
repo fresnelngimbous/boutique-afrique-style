@@ -9,12 +9,12 @@ form.addEventListener("submit", function (event) {
   const message = document.getElementById("message").value.trim();
 
   if (nom === "" || email === "" || message === "") {
-    feedback.textContent = "Veuillez remplir tous les champs avant d'envoyer.";
+    feedback.textContent = "Veuillez remplir tous les champs.";
     feedback.className = "form-feedback error";
     return;
   }
 
-  feedback.textContent = "Merci pour votre message ! Nous vous répondrons bientôt.";
+  feedback.textContent = "Message envoyé avec succès !";
   feedback.className = "form-feedback success";
   form.reset();
 });

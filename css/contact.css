@@ -52,3 +52,79 @@
 .form-feedback.success {
   color: #27ae60;
 }
+
+.contact-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.contact-container h1 {
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.contact-container > p {
+  margin-bottom: 20px;
+  color: #4b5563;
+}
+
+.champ-groupe {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.champ-groupe label {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.champ-groupe input,
+.champ-groupe textarea {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.champ-groupe input:focus,
+.champ-groupe textarea:focus {
+  outline: none;
+  border-color: #d97706;
+}
+
+.btn-envoyer {
+  background-color: #d97706;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn-envoyer:hover {
+  background-color: #b45309;
+}
+
+.retour-info {
+  margin-top: 14px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.retour-erreur {
+  color: #dc2626;
+}
+
+.retour-succes {
+  color: #16a34a;
+}

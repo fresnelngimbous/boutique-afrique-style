@@ -10,3 +10,20 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+const recherche = document.getElementById("recherche-produit");
+const produits = document.querySelectorAll(".carte-produit");
+
+recherche.addEventListener("input", function () {
+    const texte = recherche.value.toLowerCase();
+
+    produits.forEach(function (produit) {
+        const nom = produit.querySelector("h3").textContent.toLowerCase();
+
+        if (nom.includes(texte)) {
+            produit.style.display = "block";
+        } else {
+            produit.style.display = "none";
+        }
+    });
+});

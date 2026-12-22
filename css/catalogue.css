@@ -69,3 +69,17 @@
 .btn-ajouter:hover {
   background-color: #d97706;
 }
+
+.barre-recherche {
+    text-align: center;
+    margin: 25px 0;
+}
+
+#recherche-produit {
+    width: 80%;
+    max-width: 500px;
+    padding: 12px;
+    border: 1px solid #d97706;
+    border-radius: 8px;
+    font-size: 16px;
+}
